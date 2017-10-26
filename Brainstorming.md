@@ -1,4 +1,4 @@
-The purpose of this document is to collect some ideas of how to structure the AerocomPythonTools so that they become most useful.
+The purpose of this document is to collect some ideas of how to structure the aerocom_pt so that it becomes most useful.
 
 ## Design principles (very unsorted)
 * coding is done in python >= 3.6
@@ -24,7 +24,7 @@ The purpose of this document is to collect some ideas of how to structure the Ae
 
 
 
-## Current state
+## Current state of the elder AerocomPythonTools
 * start and end date existing (easily handled using pandas)
 * some things have a command line interface
 * no data objects, but dictionaries (structures)
