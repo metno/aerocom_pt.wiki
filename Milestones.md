@@ -40,8 +40,11 @@ od550aer, od550lt1aer, ang4487aer
 1. write co-location routine
 
    remember several time step sizes
+1. add command line interface
 
+   There are no classic include files in Python. Use a command line interface instead (argparse module)
 2. scatter plots
+
    write statistics to data base
 3. scatter density plots
 3. time series plots of obs and model data
