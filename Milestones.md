@@ -6,7 +6,7 @@ od550aer, od550lt1aer, ang4487aer
 
    * be able to read aerocom phase 2 and phase 3 file standard.
    * Be able to read an arbitrary time frame, smallest time step is daily at this point
-   * foresee smaller time steps (e,g, 3hrs, 1hr)
+   * foresee smaller time steps (e.g. 3hrs, 1hr)
    * source netcdf files all have same time step size
 
 1. Calculate monthly, seasonal and yearly means
