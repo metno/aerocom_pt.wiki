@@ -1,4 +1,4 @@
-List of milestones to be met fro transition to aerocom_pt
+List of milestones to be met for transition to aerocom_pt
 # Minimum feature set for usefulness 
 be able read the most basic model variables
 od550aer, od550lt1aer, ang4487aer
@@ -7,6 +7,7 @@ od550aer, od550lt1aer, ang4487aer
    * be able to read aerocom phase 2 and phase 3 file standard.
    * Be able to read an arbitrary time frame, smallest time step is daily at this point
    * foresee smaller time steps (e,g, 3hrs, 1hr)
+   * source netcdf files all have same time step size
 
 1. Calculate monthly, seasonal and yearly means
 2. map plot is as we want it
@@ -17,6 +18,7 @@ od550aer, od550lt1aer, ang4487aer
 3. area weighted global mean calculation working
 
    write the global mean into statistics file or database (the latter will avoid file locking problems with multi processing, but will make access more complicated).
+4. transfer plots to aerocom web server
 
 # Add observations: plot the OBSERVATIONS-ONLY 'model'
 1. read a selected number of observations networks
@@ -66,5 +68,9 @@ od550aer, od550lt1aer, ang4487aer
 2. add more variables
 
 # complete filtering
+1. pixel based map filters
+2. data value based filtering
+3. common point filtering
+
 
 # add profiles plots
