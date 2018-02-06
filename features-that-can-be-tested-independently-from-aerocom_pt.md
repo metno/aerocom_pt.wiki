@@ -9,3 +9,8 @@ The idea of this project would then be to try to plot several plots in parallel 
 * plot all days using multiprocessing
 * limit the number of processes to half of the logical cores so that we don't start a fork bomb.
 
+# investigate if pandas can distribute a value over time
+Problem: in the EBAS database are e.g. precipitation measurements that deliver a weekly value. For the usage for aerocom_pt we need that interpolated to a daily or hourly value distributing the weekly value evenly over all smaller time steps. As far as I could find out quickly, this kind of distribution is not supported by pandas while the opposite sum function does exist.
+
+The project to investigate is how to solve the time distribution using pandas. User defined interpolation functions can be used according to the [documentation](https://pandas.pydata.org/pandas-docs/stable/timeseries.html#resampling)
+
