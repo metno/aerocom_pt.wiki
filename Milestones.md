@@ -1,20 +1,24 @@
 List of milestones to be met fro transition to aerocom_pt
 # Minimum feature set for usefulness 
-## be able read the most basic model variables
+be able read the most basic model variables
 od550aer, od550lt1aer, ang4487aer
 1. model read
 
-   be able to read aerocom phase 2 and phase 3 file standard. 
+   * be able to read aerocom phase 2 and phase 3 file standard.
+   * Be able to read an arbitrary time frame, smallest time step is daily at this point
+   * foresee smaller time steps (e,g, 3hrs, 1hr)
 
 1. Calculate monthly, seasonal and yearly means
 2. map plot is as we want it
+
+   [example for ang4487aer](http://aerocom.met.no/cgi-bin/aerocom/surfobs_annualrs.pl?PROJECT=cci-Aerosol&MODELLIST=CCI-Aerosol-ALL&FULL=explicit&INFO=nohover&PERFORMANCE=ind&YEARFILTER=ALLYEARS&PSFILTER=ALLVARS&Type0=MAP&Run0=AATSR_SU_v4.3&Parameter0=ANG4487_AER&Station0=WORLD&Year0=an2012&Period0=mALLYEAR)
 
    do not forget the colorbars for at least the most basic variables (od550aer, od550lt1aer, ang4487aer)
 3. area weighted global mean calculation working
 
    write the global mean into statistics file or database (the latter will avoid file locking problems with multi processing, but will make access more complicated).
 
-## be able to plot observations
+# Add observations: plot the OBSERVATIONS-ONLY 'model'
 1. read a selected number of observations networks
 
    * AERONETSun V3 L1.5 and L2.0
@@ -22,5 +26,11 @@ od550aer, od550lt1aer, ang4487aer
 
 2. plot the time series plots
 
-   daily and monthly; 
+   [monthly only](http://aerocom.met.no/cgi-bin/aerocom/surfobs_annualrs.pl?PROJECT=cci-Aerosol&MODELLIST=CCI-Aerosol-ALL&FULL=explicit&INFO=nohover&PERFORMANCE=ind&YEARFILTER=ALLYEARS&PSFILTER=ALLVARS&Type0=SERIES&Ref0=AERONETSun2.0&Run0=OBSERVATIONS-ONLY&Parameter0=ANG4487_AER&Station0=AbracosHill&Year0=an2005&Period0=mALLYEAR)
+
+   Foresee different time steps 
+
+3. plot the [sitelocation](http://aerocom.met.no/cgi-bin/aerocom/surfobs_annualrs.pl?PROJECT=cci-Aerosol&MODELLIST=CCI-Aerosol-ALL&FULL=explicit&INFO=nohover&PERFORMANCE=ind&YEARFILTER=ALLYEARS&PSFILTER=ALLVARS&Type0=SITELOCATION&Ref0=AERONETSun2.0&Run0=OBSERVATIONS-ONLY&Parameter0=ANG4487_AER&Station0=EUROPE&Year0=an2005&Period0=mALLYEAR) plots
+
+   also needs filtering of at least the rectangular regions
 
