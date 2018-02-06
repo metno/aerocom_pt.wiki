@@ -30,4 +30,4 @@ Several filters can be applied at one after another (in the current aerocom-tool
 * filtering code needs to cover all data types
 * filter might need additional variables to be read
 * filter might need additional variables to be calculated
-* filter might show up in the plot file name (e.g. SatelliteFlag in the current aerocom-tools that just remove observational data where not satellite retrieval provided data
+* filter might *not* show up in the plot file name (e.g. SatelliteFlag in the current aerocom-tools that just remove observational data where not satellite retrieval provided data)
