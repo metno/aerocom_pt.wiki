@@ -23,3 +23,5 @@ Possible way of doing that (example: monthly mean, we want at least 3 measuremen
 * calculate monthly mean of data time series
 * replace every time step of the monthly mean where the sum is smaller than 3 with NaN
 
+# redo (parts of) aerosol alert in python
+Problem: the current [aerosol alert](https://github.com/metno/CAMS-Aerosol-Alert) system is shell and nco based and therefore partially pretty slow. Try to speed that up by doing at least parts in Python.
