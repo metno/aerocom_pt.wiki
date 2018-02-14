@@ -14,7 +14,7 @@ Problem: in the EBAS database are e.g. precipitation measurements that deliver a
 
 The project to investigate is how to solve the time distribution using pandas. User defined re-sample functions can be used according to the [documentation](https://pandas.pydata.org/pandas-docs/stable/timeseries.html#resampling)
 
-# investigate how to calculate timely means only if there's a certain number of measurements
+# investigate how to calculate timely means only if there's a certain number of measurements with pandas
 Problem: We do not want to calculate a monthly mean of a time series if it would be calculated from a very small number of measurements. At this point we want at least 2 measurements, but this number can change.
 
 Possible way of doing that (example: monthly mean, we want at least 3 measurements per month):
